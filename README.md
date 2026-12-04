@@ -1,5 +1,3 @@
-<img width="691" height="918" alt="Screenshot 2026-12-04 081543" src="https://github.com/user-attachments/assets/8aacdd8b-f1cb-4063-b6d9-54bedc5344ad" /># Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
-
 # Reg No: 212224220011
 # Name: ASHIKA T R 
 
@@ -38,7 +36,7 @@ Step 7 - Save and export diagrams as images or PDF.
 <img width="440" height="867" alt="Screenshot 2026-12-04 082237" src="https://github.com/user-attachments/assets/502a1e03-610f-4ba1-9206-6df3c1b9a4e8" />
 
 # Sequence Diagram
-![Uploading Screenshot 2026-12-04 090212.png…]()
+<img width="478" height="435" alt="Screenshot 2026-12-04 090212" src="https://github.com/user-attachments/assets/0908fa47-6a82-4270-8426-b57a2708f41f" />
 
 
 # Package Diagram
